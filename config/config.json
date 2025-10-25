@@ -1,0 +1,6 @@
+{
+  "input_file": "Data/input/sample_route.csv",
+  "output_file": "Data/output/route_output.csv",
+  "map_html": "Data/Maps/route_map.html",
+  "map_image": "Data/Maps/route_map.png"
+}
